@@ -1,0 +1,9 @@
+# A program ezekkel a verziókkal készült és ezekkel tesztelve fut (Python 3.12.2, Windows 11).
+numpy==2.3.1
+scipy==1.18.1
+pandas==2.3.1
+matplotlib==3.11.2
+openpyxl==3.1.5
+streamlit==1.65.0
+# csak a tesztekhez
+pytest==9.1.1
