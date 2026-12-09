@@ -1,0 +1,225 @@
+{
+ "verzio": 1,
+ "muveletelem": "hosszesztergalas",
+ "geometria": {
+  "D": 80.0,
+  "L": 200.0,
+  "ap": 2.5
+ },
+ "gep": {
+  "P_max": 25.0,
+  "eta": 0.8,
+  "n_min": 50,
+  "n_max": 4000,
+  "f_min": 0.05,
+  "f_max": 0.6,
+  "M_max": 200.0
+ },
+ "szerszam": {
+  "r_eps": 0.8,
+  "kappa_r": 95.0,
+  "kc11": 1500.0,
+  "mc": 0.22,
+  "gamma": 0.0,
+  "gamma_ref": 0.0
+ },
+ "korlatok": {
+  "Ra_max": 6.3
+ },
+ "gazdasagi": {
+  "K_M": 132.69,
+  "K_S": 990.0,
+  "t_cs": 2.0,
+  "t_mell": 2.0
+ },
+ "beallitasok": {
+  "seed": 1,
+  "megoldo": "auto",
+  "ervenyesseg": "doboz",
+  "ovatos": false
+ },
+ "nev": "M03 a 22 mért pontból",
+ "leiras": "Johansson et al. (2018) 1. táblázat – ugyanaz az eset pontokként.",
+ "eltartam": {
+  "mod": "pontok",
+  "modell": "auto",
+  "pontok": [
+   {
+    "vc": 260.0,
+    "f": 0.5,
+    "ap": 3.5,
+    "T": 7.65,
+    "forras": "irodalom",
+    "eredeti": "Johansson et al. 2018, 1. táblázat"
+   },
+   {
+    "vc": 245.0,
+    "f": 0.5,
+    "ap": 3.5,
+    "T": 9.51,
+    "forras": "irodalom",
+    "eredeti": "Johansson et al. 2018, 1. táblázat"
+   },
+   {
+    "vc": 230.0,
+    "f": 0.5,
+    "ap": 3.5,
+    "T": 13.17,
+    "forras": "irodalom",
+    "eredeti": "Johansson et al. 2018, 1. táblázat"
+   },
+   {
+    "vc": 215.0,
+    "f": 0.5,
+    "ap": 3.5,
+    "T": 17.55,
+    "forras": "irodalom",
+    "eredeti": "Johansson et al. 2018, 1. táblázat"
+   },
+   {
+    "vc": 200.0,
+    "f": 0.5,
+    "ap": 3.5,
+    "T": 20.34,
+    "forras": "irodalom",
+    "eredeti": "Johansson et al. 2018, 1. táblázat"
+   },
+   {
+    "vc": 185.0,
+    "f": 0.5,
+    "ap": 3.5,
+    "T": 30.24,
+    "forras": "irodalom",
+    "eredeti": "Johansson et al. 2018, 1. táblázat"
+   },
+   {
+    "vc": 170.0,
+    "f": 0.5,
+    "ap": 3.5,
+    "T": 33.85,
+    "forras": "irodalom",
+    "eredeti": "Johansson et al. 2018, 1. táblázat"
+   },
+   {
+    "vc": 150.0,
+    "f": 0.5,
+    "ap": 3.5,
+    "T": 71.03,
+    "forras": "irodalom",
+    "eredeti": "Johansson et al. 2018, 1. táblázat"
+   },
+   {
+    "vc": 355.0,
+    "f": 0.35,
+    "ap": 2.0,
+    "T": 10.05,
+    "forras": "irodalom",
+    "eredeti": "Johansson et al. 2018, 1. táblázat"
+   },
+   {
+    "vc": 490.0,
+    "f": 0.15,
+    "ap": 2.0,
+    "T": 12.24,
+    "forras": "irodalom",
+    "eredeti": "Johansson et al. 2018, 1. táblázat"
+   },
+   {
+    "vc": 410.0,
+    "f": 0.25,
+    "ap": 2.0,
+    "T": 14.34,
+    "forras": "irodalom",
+    "eredeti": "Johansson et al. 2018, 1. táblázat"
+   },
+   {
+    "vc": 455.0,
+    "f": 0.2,
+    "ap": 1.5,
+    "T": 14.17,
+    "forras": "irodalom",
+    "eredeti": "Johansson et al. 2018, 1. táblázat"
+   },
+   {
+    "vc": 430.0,
+    "f": 0.2,
+    "ap": 3.0,
+    "T": 18.7,
+    "forras": "irodalom",
+    "eredeti": "Johansson et al. 2018, 1. táblázat"
+   },
+   {
+    "vc": 420.0,
+    "f": 0.25,
+    "ap": 2.0,
+    "T": 9.06,
+    "forras": "irodalom",
+    "eredeti": "Johansson et al. 2018, 1. táblázat"
+   },
+   {
+    "vc": 365.0,
+    "f": 0.35,
+    "ap": 2.0,
+    "T": 7.0,
+    "forras": "irodalom",
+    "eredeti": "Johansson et al. 2018, 1. táblázat"
+   },
+   {
+    "vc": 405.0,
+    "f": 0.3,
+    "ap": 1.5,
+    "T": 11.2,
+    "forras": "irodalom",
+    "eredeti": "Johansson et al. 2018, 1. táblázat"
+   },
+   {
+    "vc": 330.0,
+    "f": 0.4,
+    "ap": 2.5,
+    "T": 4.64,
+    "forras": "irodalom",
+    "eredeti": "Johansson et al. 2018, 1. táblázat"
+   },
+   {
+    "vc": 420.0,
+    "f": 0.25,
+    "ap": 2.0,
+    "T": 9.66,
+    "forras": "irodalom",
+    "eredeti": "Johansson et al. 2018, 1. táblázat"
+   },
+   {
+    "vc": 365.0,
+    "f": 0.35,
+    "ap": 2.0,
+    "T": 10.65,
+    "forras": "irodalom",
+    "eredeti": "Johansson et al. 2018, 1. táblázat"
+   },
+   {
+    "vc": 405.0,
+    "f": 0.3,
+    "ap": 1.5,
+    "T": 13.45,
+    "forras": "irodalom",
+    "eredeti": "Johansson et al. 2018, 1. táblázat"
+   },
+   {
+    "vc": 330.0,
+    "f": 0.35,
+    "ap": 2.5,
+    "T": 13.29,
+    "forras": "irodalom",
+    "eredeti": "Johansson et al. 2018, 1. táblázat"
+   },
+   {
+    "vc": 330.0,
+    "f": 0.4,
+    "ap": 2.5,
+    "T": 10.74,
+    "forras": "irodalom",
+    "eredeti": "Johansson et al. 2018, 1. táblázat"
+   }
+  ]
+ }
+}

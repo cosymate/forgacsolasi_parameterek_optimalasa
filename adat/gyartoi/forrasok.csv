@@ -1,0 +1,9 @@
+forras_id,gyarto,cim,kiadas,fajlnev,oldalak,tartalom
+S1,Sandvik Coromant,"CoroKey – Easy to choose, easy to use",2010,Corokey_2010_correction_table.pdf,9; 18; 25 (azonos),"Keménységi korrekció; éltartam-korrekció + f–vc kompenzáció; vágási adatok, CMC 02.1 / HB 180"
+S2,Sandvik Coromant,Training Handbook – Metal cutting technology (C-2920-40),2020,training_handbook_C-2920-40.pdf,28 (A 26); 364–368 (H 66–70); 369 (H 71); 370 (H 72); 374 (H 76); 381,"kc1-tartományok; gazdaságosság; 15 min alap + korrekció; keménységi korrekció; f–vc kompenzáció; fogalmak (mc, homlokszög)"
+S3,Sandvik Coromant,Turning tools (General turning),2020,"Turning_tools_Struzenje_1-350.pdf (ugyanez: turning_tools_c-2900-27.pdf, 352. o.)",282 (A 278); 287 (A 283),Vágósebesség-ajánlás MC/CMC szerint kc1-gyel; lapkák ajánlott ap/fn-tartománya
+S4,Sandvik Coromant,Rotating tools catalogue 2020 – North American version (C-2900-29),"2020, mód. 2023",rotating_tools_c-2900-29.pdf,226 (I 222),"Marási vágási adatok: kc1, HB, mc"
+S5,Sandvik Coromant,CoroDrill 460 – Cutting data,nincs megadva,corodrill460-cuttingdata-en-us.pdf,1,Fúrás: vc min–kezdő–max MC szerint
+S6,Seco Tools,Turning 2026.2 (GB),2026,SecoTools_GB-Turning-20262pdf.pdf,68 (66); 103 (101); 106–111 (104–109); 113 (111); 1038 (1036),"Online Taylor-görbe leírása; képletek (Ra, Pc); vágósebesség-táblák referencia-éltartammal; forgácstörő-tartomány; SMG kc1.1, mc"
+S7,Seco Tools,Milling 2026.2 (GB),2026,SecoTools_GB-Milling-20262pdf.pdf,940 (938),ae/DC szerinti sebességszorzó azonos éltartamhoz
+W1,Sandvik Coromant,"Specific cutting force (weboldal, knowledge/materials)",megtekintve: 2026-10-23,https://www.sandvik.coromant.com/en-gb/knowledge/materials/specific-cutting-force,–,"kc1 definíciója: h = 1 mm, 1 mm²; γ0 = 0° semleges lapkára"

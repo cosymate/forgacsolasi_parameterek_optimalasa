@@ -1,0 +1,118 @@
+{
+ "verzio": 1,
+ "nev": "Katalógus + üzemi pontok (KITALÁLT számok)",
+ "leiras": "Szemléltető mintafeladat: 6 (kitalált) katalóguspont f = 0,25-nél + 2 üzemi pont f = 0,35-nél (30 és 52 db/él). A darab/él → T átváltást a program végzi (T = N · t_g).",
+ "muveletelem": "hosszesztergalas",
+ "geometria": {
+  "D": 60.0,
+  "L": 150.0,
+  "ap": 2.0
+ },
+ "gep": {
+  "P_max": 15.0,
+  "eta": 1.0,
+  "n_min": 50,
+  "n_max": 4000,
+  "f_min": 0.05,
+  "f_max": 0.6
+ },
+ "szerszam": {
+  "r_eps": 0.8,
+  "kappa_r": 95.0,
+  "kc11": 1500.0,
+  "mc": 0.25
+ },
+ "korlatok": {
+  "Ra_max": 6.3
+ },
+ "gazdasagi": {
+  "K_M": 132.69,
+  "K_S": 990.0,
+  "t_cs": 2.0,
+  "t_mell": 2.0
+ },
+ "eltartam": {
+  "mod": "pontok",
+  "modell": "auto",
+  "pontok": [
+   {
+    "vc": 286.0,
+    "f": 0.25,
+    "ap": 2.0,
+    "T": 10.0,
+    "forras": "katalogus",
+    "eredeti": "260 × 1,10 @ 10 min (KITALÁLT katalógus)",
+    "suly": 1.0
+   },
+   {
+    "vc": 260.0,
+    "f": 0.25,
+    "ap": 2.0,
+    "T": 15.0,
+    "forras": "katalogus",
+    "eredeti": "260 × 1,00 @ 15 min (KITALÁLT katalógus)",
+    "suly": 1.0
+   },
+   {
+    "vc": 247.0,
+    "f": 0.25,
+    "ap": 2.0,
+    "T": 20.0,
+    "forras": "katalogus",
+    "eredeti": "260 × 0,95 @ 20 min (KITALÁLT katalógus)",
+    "suly": 1.0
+   },
+   {
+    "vc": 226.2,
+    "f": 0.25,
+    "ap": 2.0,
+    "T": 30.0,
+    "forras": "katalogus",
+    "eredeti": "260 × 0,87 @ 30 min (KITALÁLT katalógus)",
+    "suly": 1.0
+   },
+   {
+    "vc": 208.0,
+    "f": 0.25,
+    "ap": 2.0,
+    "T": 45.0,
+    "forras": "katalogus",
+    "eredeti": "260 × 0,80 @ 45 min (KITALÁLT katalógus)",
+    "suly": 1.0
+   },
+   {
+    "vc": 195.0,
+    "f": 0.25,
+    "ap": 2.0,
+    "T": 60.0,
+    "forras": "katalogus",
+    "eredeti": "260 × 0,75 @ 60 min (KITALÁLT katalógus)",
+    "suly": 1.0
+   },
+   {
+    "vc": 230.0,
+    "f": 0.35,
+    "ap": 2.0,
+    "N": 30,
+    "forras": "uzem"
+   },
+   {
+    "vc": 200.0,
+    "f": 0.35,
+    "ap": 2.0,
+    "N": 52,
+    "forras": "uzem"
+   }
+  ]
+ },
+ "referencia": {
+  "vc": 260.0,
+  "f": 0.25
+ },
+ "beallitasok": {
+  "seed": 1,
+  "megoldo": "auto",
+  "ervenyesseg": "jelzes",
+  "ovatos": false
+ }
+}

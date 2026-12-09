@@ -1,0 +1,17 @@
+{
+ "forras_fajl": "adat/gyartoi_adatok.xlsx",
+ "sha256": "dabbb967da548d1968ab81038a17e5060290170679e7fbf1e05d8c38dbbc1d0b",
+ "importalva": "2026-10-23",
+ "sorok": {
+  "forrasok": 8,
+  "eltartam_korrekcio": 7,
+  "kemenyseg_korrekcio": 9,
+  "vc_f_pontok": 136,
+  "kienzle": 15,
+  "korlatok": 3,
+  "furas_vc_ablak": 1,
+  "maras_ae": 10,
+  "c45_pontkeszlet": 9
+ },
+ "kemenyseg_referencia_HB": 180.0
+}

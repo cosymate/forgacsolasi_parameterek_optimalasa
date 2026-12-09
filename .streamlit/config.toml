@@ -1,0 +1,11 @@
+[theme]
+# világos téma: az ábrák (matplotlib) világos felületűek, így a felület egységes
+base = "light"
+primaryColor = "#2a78d6"
+
+[browser]
+gatherUsageStats = false
+
+[client]
+# E-terv E.0/9: a „Deploy” és a fejlesztői menü elrejtése
+toolbarMode = "minimal"

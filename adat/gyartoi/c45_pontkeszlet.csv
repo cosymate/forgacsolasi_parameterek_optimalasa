@@ -1,0 +1,10 @@
+sor,vc,f,ap,T,forras,eredeti,megjegyzes
+1,435.0,0.2,2.5,15,katalogus,"Seco S6 107. o. (105), TP2501 – vc_f_pontok 8. sor",közvetlen katalógusérték
+2,375.0,0.3,2.5,15,katalogus,"Seco S6 107. o. (105), TP2501 – vc_f_pontok 9. sor",közvetlen katalógusérték
+3,330.0,0.4,2.5,15,katalogus,"Seco S6 107. o. (105), TP2501 – vc_f_pontok 10. sor",közvetlen katalógusérték
+4,416.25000000000006,0.3,2.5,10,katalogus,"Seco 375 m/min (15 min) × Sandvik-szorzó 1,11",SZÁRMAZTATOTT (feltevés: Sandvik-korrekció)
+5,348.75,0.3,2.5,20,katalogus,"Seco 375 m/min (15 min) × Sandvik-szorzó 0,93",SZÁRMAZTATOTT (feltevés: Sandvik-korrekció)
+6,330.0,0.3,2.5,25,katalogus,"Seco 375 m/min (15 min) × Sandvik-szorzó 0,88",SZÁRMAZTATOTT (feltevés: Sandvik-korrekció)
+7,315.0,0.3,2.5,30,katalogus,"Seco 375 m/min (15 min) × Sandvik-szorzó 0,84",SZÁRMAZTATOTT (feltevés: Sandvik-korrekció)
+8,281.25,0.3,2.5,45,katalogus,"Seco 375 m/min (15 min) × Sandvik-szorzó 0,75",SZÁRMAZTATOTT (feltevés: Sandvik-korrekció)
+9,262.5,0.3,2.5,60,katalogus,"Seco 375 m/min (15 min) × Sandvik-szorzó 0,70",SZÁRMAZTATOTT (feltevés: Sandvik-korrekció)

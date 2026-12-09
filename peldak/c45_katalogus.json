@@ -1,0 +1,145 @@
+{
+ "verzio": 1,
+ "nev": "C45-katalógus (valós gyártói adat)",
+ "leiras": "Seco Turning 2026.2, 107. o. (105): CNMG120408-M3, TP2501, ap 2,5 mm, 15 min-es vc-ajánlások + a Sandvik-féle éltartam-korrekcióval származtatott pontok (feltevés). D.12/7 validációs eset.",
+ "muveletelem": "hosszesztergalas",
+ "geometria": {
+  "D": 60.0,
+  "L": 150.0,
+  "ap": 2.5
+ },
+ "gep": {
+  "P_max": 15.0,
+  "eta": 1.0,
+  "n_min": 50,
+  "n_max": 4000,
+  "f_min": 0.05,
+  "f_max": 0.6
+ },
+ "szerszam": {
+  "r_eps": 0.8,
+  "kappa_r": 95.0,
+  "kc11": 2000.0,
+  "mc": 0.15,
+  "f_min": 0.12,
+  "f_max": 0.6,
+  "ap_min": 0.2,
+  "ap_max": 4.0,
+  "ablak_forras": "Seco S6 113. o. (111): -M3 forgácstörő"
+ },
+ "korlatok": {
+  "Ra_max": 6.3
+ },
+ "gazdasagi": {
+  "K_M": 132.69,
+  "K_S": 990.0,
+  "t_cs": 2.0,
+  "t_mell": 2.0
+ },
+ "eltartam": {
+  "mod": "pontok",
+  "pontok": [
+   {
+    "vc": 435.0,
+    "f": 0.2,
+    "ap": 2.5,
+    "T": 15.0,
+    "forras": "katalógus",
+    "eredeti": "Seco S6 107. o. (105), TP2501 – vc_f_pontok 8. sor",
+    "suly": 1.0,
+    "megjegyzes": "közvetlen katalógusérték"
+   },
+   {
+    "vc": 375.0,
+    "f": 0.3,
+    "ap": 2.5,
+    "T": 15.0,
+    "forras": "katalógus",
+    "eredeti": "Seco S6 107. o. (105), TP2501 – vc_f_pontok 9. sor",
+    "suly": 1.0,
+    "megjegyzes": "közvetlen katalógusérték"
+   },
+   {
+    "vc": 330.0,
+    "f": 0.4,
+    "ap": 2.5,
+    "T": 15.0,
+    "forras": "katalógus",
+    "eredeti": "Seco S6 107. o. (105), TP2501 – vc_f_pontok 10. sor",
+    "suly": 1.0,
+    "megjegyzes": "közvetlen katalógusérték"
+   },
+   {
+    "vc": 416.25000000000006,
+    "f": 0.3,
+    "ap": 2.5,
+    "T": 10.0,
+    "forras": "katalógus – származtatott",
+    "eredeti": "Seco 375 m/min (15 min) × Sandvik-szorzó 1,11",
+    "suly": 1.0,
+    "megjegyzes": "SZÁRMAZTATOTT (feltevés: Sandvik-korrekció)"
+   },
+   {
+    "vc": 348.75,
+    "f": 0.3,
+    "ap": 2.5,
+    "T": 20.0,
+    "forras": "katalógus – származtatott",
+    "eredeti": "Seco 375 m/min (15 min) × Sandvik-szorzó 0,93",
+    "suly": 1.0,
+    "megjegyzes": "SZÁRMAZTATOTT (feltevés: Sandvik-korrekció)"
+   },
+   {
+    "vc": 330.0,
+    "f": 0.3,
+    "ap": 2.5,
+    "T": 25.0,
+    "forras": "katalógus – származtatott",
+    "eredeti": "Seco 375 m/min (15 min) × Sandvik-szorzó 0,88",
+    "suly": 1.0,
+    "megjegyzes": "SZÁRMAZTATOTT (feltevés: Sandvik-korrekció)"
+   },
+   {
+    "vc": 315.0,
+    "f": 0.3,
+    "ap": 2.5,
+    "T": 30.0,
+    "forras": "katalógus – származtatott",
+    "eredeti": "Seco 375 m/min (15 min) × Sandvik-szorzó 0,84",
+    "suly": 1.0,
+    "megjegyzes": "SZÁRMAZTATOTT (feltevés: Sandvik-korrekció)"
+   },
+   {
+    "vc": 281.25,
+    "f": 0.3,
+    "ap": 2.5,
+    "T": 45.0,
+    "forras": "katalógus – származtatott",
+    "eredeti": "Seco 375 m/min (15 min) × Sandvik-szorzó 0,75",
+    "suly": 1.0,
+    "megjegyzes": "SZÁRMAZTATOTT (feltevés: Sandvik-korrekció)"
+   },
+   {
+    "vc": 262.5,
+    "f": 0.3,
+    "ap": 2.5,
+    "T": 60.0,
+    "forras": "katalógus – származtatott",
+    "eredeti": "Seco 375 m/min (15 min) × Sandvik-szorzó 0,70",
+    "suly": 1.0,
+    "megjegyzes": "SZÁRMAZTATOTT (feltevés: Sandvik-korrekció)"
+   }
+  ],
+  "modell": "auto"
+ },
+ "referencia": {
+  "vc": 375.0,
+  "f": 0.3
+ },
+ "beallitasok": {
+  "seed": 1,
+  "megoldo": "auto",
+  "ervenyesseg": "doboz",
+  "ovatos": false
+ }
+}

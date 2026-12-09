@@ -1,0 +1,64 @@
+{
+ "verzio": 1,
+ "nev": "Fúrás (KITALÁLT állandók)",
+ "leiras": "Szemléltetés: kiterjesztett Taylor (T = 20 min vc = 110, f = 0,2-nél); a vc-ablak a CoroDrill 460 adatlapjáról (S5: 88–132 m/min, P1.2).",
+ "muveletelem": "furas",
+ "geometria": {
+  "d": 10.0,
+  "L": 30.0
+ },
+ "gep": {
+  "P_max": 15.0,
+  "eta": 1.0,
+  "n_min": 50,
+  "n_max": 8000,
+  "f_min": 0.05,
+  "f_max": 0.6
+ },
+ "szerszam": {
+  "kappa_r": 70.0,
+  "kc11": 1600.0,
+  "mc": 0.25,
+  "f_min": 0.1,
+  "f_max": 0.35,
+  "vc_min": 88.0,
+  "vc_max": 132.0,
+  "ablak_forras": "Sandvik CoroDrill 460 Cutting data (S5), 1. o."
+ },
+ "korlatok": {},
+ "gazdasagi": {
+  "K_M": 132.69,
+  "K_S": 4500.0,
+  "t_cs": 2.0,
+  "t_mell": 2.0
+ },
+ "eltartam": {
+  "mod": "csalad",
+  "csalad": "kiterjesztett_taylor",
+  "parameterek": {
+   "Cv": 89.55991693811896,
+   "m": 0.2,
+   "yv": 0.5
+  },
+  "doboz": {
+   "vc": [
+    88,
+    132
+   ],
+   "f": [
+    0.1,
+    0.35
+   ]
+  }
+ },
+ "referencia": {
+  "vc": 110.0,
+  "f": 0.2
+ },
+ "beallitasok": {
+  "seed": 1,
+  "megoldo": "auto",
+  "ervenyesseg": "doboz",
+  "ovatos": false
+ }
+}

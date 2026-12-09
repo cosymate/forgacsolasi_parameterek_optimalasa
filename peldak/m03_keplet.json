@@ -1,0 +1,67 @@
+{
+ "verzio": 1,
+ "muveletelem": "hosszesztergalas",
+ "geometria": {
+  "D": 80.0,
+  "L": 200.0,
+  "ap": 2.5
+ },
+ "gep": {
+  "P_max": 25.0,
+  "eta": 0.8,
+  "n_min": 50,
+  "n_max": 4000,
+  "f_min": 0.05,
+  "f_max": 0.6,
+  "M_max": 200.0
+ },
+ "szerszam": {
+  "r_eps": 0.8,
+  "kappa_r": 95.0,
+  "kc11": 1500.0,
+  "mc": 0.22,
+  "gamma": 0.0,
+  "gamma_ref": 0.0
+ },
+ "korlatok": {
+  "Ra_max": 6.3
+ },
+ "gazdasagi": {
+  "K_M": 132.69,
+  "K_S": 990.0,
+  "t_cs": 2.0,
+  "t_mell": 2.0
+ },
+ "beallitasok": {
+  "seed": 1,
+  "megoldo": "auto",
+  "ervenyesseg": "doboz",
+  "ovatos": false
+ },
+ "nev": "M03 képletként (kiterjesztett Taylor)",
+ "leiras": "C45E + Seco bevonatos keményfém (Johansson et al. 2018, 22 pont); ln T-re illesztett állandók.",
+ "eltartam": {
+  "mod": "csalad",
+  "csalad": "kiterjesztett_taylor",
+  "parameterek": {
+   "Cv": 422.03,
+   "m": 0.2876,
+   "yv": 0.5987,
+   "xv": 0.2185
+  },
+  "doboz": {
+   "vc": [
+    150,
+    490
+   ],
+   "f": [
+    0.15,
+    0.5
+   ],
+   "ap": [
+    1.5,
+    3.5
+   ]
+  }
+ }
+}

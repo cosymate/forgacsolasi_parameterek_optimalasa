@@ -1,0 +1,4 @@
+forras_id,oldal,gyarto,tetel,ap_ajanlott,ap_min,ap_max,f_ajanlott,f_min,f_max,claude_ellenorzes,felhasznalo_ellenorizte,megjegyzes
+S6,113 / 111,Seco,-M3 forgácstörő (pl. CNMG120408-M3),,0.2,4.0,,0.12,0.6,szöveg,,"Félsimító–közepes nagyolás, acél és rozsdamentes"
+S3,287 / A 283,Sandvik,CNMG120408-PM,3.0,0.5,5.5,0.3,0.15,0.5,szöveg,,
+S1,25 / 25,Sandvik,CNMG 12 04 08-WF,1.0,0.25,4.0,0.3,0.1,0.5,kép,,Wiper (simító)
